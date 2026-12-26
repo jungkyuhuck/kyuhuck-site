@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ESV3DY92LY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ESV3DY92LY');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="규혁 다이얼로그 — 개발자 정규혁의 생각과 기록">
+<title>규혁 다이얼로그 | 정규혁</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#071525;--ink:#142334;--muted:#627181;--line:#dce5e9;--mint:#27e2b3;--green:#087e67;--sky:#5aa9ff;--paper:#f4f8fa;--white:#fff}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:100px}
+  body{margin:0;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.9;color:var(--ink);background:var(--paper);word-break:keep-all;overflow-wrap:break-word}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible{outline:3px solid #078b71;outline-offset:5px}
+  .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+
+  /* header / nav */
+  header{position:sticky;top:0;z-index:10;background:rgba(244,248,250,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+  .brand{font-family:Manrope,Arial,sans-serif;font-weight:800;letter-spacing:-.03em}
+  .brand b{color:var(--green)}
+  .brand span{color:var(--muted);font-size:13px;letter-spacing:.12em;margin-left:15px}
+  .nav-links{display:flex;align-items:center;gap:10px}
+  .nav-links a{padding:8px 18px;border-radius:999px;font-size:15px;font-weight:700;transition:.25s}
+  .nav-links a:hover{background:var(--navy);color:#fff}
+  .nav-links a.active{background:var(--navy);color:#fff}
+
+  /* hero */
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:72px 0 60px}
+  .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--mint);filter:blur(180px);opacity:.14;right:-120px;top:-240px}
+  .hero:after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--sky);filter:blur(150px);opacity:.12;left:30%;bottom:-220px}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{font:700 13px/1.6 Manrope,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+  .hero h1{font-size:clamp(30px,5vw,56px);line-height:1.25;letter-spacing:-.045em;margin:18px 0 20px;max-width:16ch}
+  .hero h1 em{font-style:normal;color:var(--mint)}
+  .deck{max-width:640px;color:#b7c7d6;font-size:18px;margin:0}
+  .deck strong{color:#fff}
+  .post-meta{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:30px;font-size:14px;color:#aebfce}
+  .post-meta b{color:#fff;font-weight:600}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .tag{font-size:13px;border:1px solid #354655;border-radius:6px;padding:4px 11px;color:#cbd8e1}
+
+  /* article */
+  .layout{max-width:760px;margin:0 auto;padding:60px 24px 20px}
+  .article p{margin:0 0 22px}
+  .lead-p{font-size:20px;line-height:1.95;color:var(--ink)}
+  .date-mark{font:700 14px/1.7 Manrope,monospace;letter-spacing:.06em;color:var(--green);margin-bottom:6px}
+  .article h2{font-size:25px;line-height:1.5;letter-spacing:-.03em;margin:46px 0 18px}
+  .article strong{color:var(--ink)}
+  .pull{border-left:4px solid var(--green);background:#e7f5f0;padding:24px 28px;margin:34px 0;border-radius:0 12px 12px 0}
+  .pull p{margin:0;font-size:19px;font-weight:700;line-height:1.7;color:#0d3b30}
+  .accent{color:var(--green);font-weight:700}
+  .emph{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:38px 0;line-height:1.5;text-align:center}
+  .closer{margin-top:46px;padding:30px;border:1px solid #bddecf;background:#e5f5ed;border-radius:14px;text-align:center}
+  .closer p{margin:0 0 10px;font-size:19px;font-weight:700;color:#0d3b30}
+  .closer p:last-child{margin:0}
+  .sign{margin-top:38px;padding-top:24px;border-top:1px solid var(--line);font-style:italic;color:var(--muted);font-size:15px}
+  .entry-divider{margin:72px 0 10px;padding-top:36px;border-top:1px dashed var(--line);text-align:center}
+  .entry-divider .lbl{font:700 12px/1 Manrope,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+
+  /* author */
+  .author{display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);margin-top:48px;padding-top:28px}
+  .avatar{width:48px;height:48px;background:var(--navy);color:var(--mint);display:grid;place-items:center;border-radius:50%;font:800 16px Manrope,monospace;flex-shrink:0}
+  .author b{display:block}
+  .author small{display:block;color:var(--muted);font-size:14px}
+
+  footer{background:var(--navy);color:#a7bac9;padding:28px 0;font-size:13px;margin-top:40px}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .top{color:var(--mint);font-weight:700}
+
+  @media(max-width:600px){
+    .wrap{width:calc(100% - 32px)}
+    nav{height:64px}.brand span{display:none}
+    .nav-links a{padding:7px 13px;font-size:14px}
+    .hero{padding:44px 0 40px}
+    .layout{padding:40px 20px 10px}
+    .lead-p{font-size:18px}.deck{font-size:16px}
+    .emph{font-size:19px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* mobile nav hardening */
+  @media(max-width:640px){header nav{flex-wrap:wrap;height:auto;row-gap:10px;padding-top:11px;padding-bottom:11px}.nav-links{width:100%;order:3;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;gap:8px}.nav-links::-webkit-scrollbar{display:none}.nav-links a,.nav-links .intro{flex:0 0 auto;white-space:nowrap}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="주 메뉴">
+    <a class="brand" href="./index.html">KYUHYUK<b>.</b><span>DIALOGUE</span></a>
+    <div class="nav-links"><a href="./notice_kyuhuc.html">규혁 논문</a><a href="./ai.html">규혁AI작곡 목록</a>
+      <a href="./index.html">소개</a>
+      <a href="./blog.html">블로그</a>
+      <!-- diary-tab hidden (temporary): <a class="active" href="./dai.html">규혁 다이얼로그</a> -->
+      
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">규혁 다이얼로그</p>
+    <h1>내 제자가, <em>이제는 내가 배우는 사람이 되었다</em></h1>
+    <p class="deck">띠동갑 차이 나는 퍼블리셔 제자가 프로덕트 개발자가 되고, 며칠 전엔 <strong>팀장</strong>이 되었다. 가르친다는 건, 결국 함께 자라는 일이었다.</p>
+    <div class="post-meta">
+      <span>작성자 <b>정규혁</b></span>
+      <span>작성일 <b>2026년 12월 9일</b></span>
+      <span>읽는 시간 <b>약 3분</b></span>
+    </div>
+    <div class="tags">
+      <span class="tag">#후배</span>
+      <span class="tag">#제자</span>
+      <span class="tag">#리스펙</span>
+      <span class="tag">#성장</span>
+      <span class="tag">#함께자람</span>
+    </div>
+  </div>
+</section>
+
+<main class="layout">
+  <article class="article">
+    <p class="date-mark">2026년 12월 9일.</p>
+    <p class="lead-p">요즘 후배들에게 메일을 참 많이 받는다. 조언을 구하는 메일이다.</p>
+
+    <p>개발에 진심인 친구들이다. 의욕도 좋고, 던지는 질문의 결도 좋다. 솔직히 말하면 — <strong>요즘 후배들, 어쩌면 지금의 기성 개발자들보다 더 나은 것 같다.</strong> 그런 생각이 들 때마다 오히려 기분이 좋다. 다음 세대가 이렇게 단단하게 올라오고 있구나 싶어서.</p>
+
+    <h2>내 제자이자, 이제는 내가 배우는 사람</h2>
+
+    <p>그러다 한 친구와 이야기를 나누던 중 ‘퍼블리셔’ 이야기가 나왔다. 내가 참 아끼는 동생이 퍼블리셔 출신이다. 나와 <strong>띠동갑이나 차이 나는</strong> 어린 동생이지만, 개발로 보면 내 제자다. 백엔드도 가르쳐주고, 프론트엔드도 — React와 Vue까지 하나하나 알려줬다.</p>
+
+    <p>그 어린 퍼블리셔는 이제 어엿한 <strong>프로덕트 개발자</strong>가 되었다. 그리고 며칠 전에는, <strong>팀장이 되었다며 나에게 밥을 샀다.</strong> 얻어먹는 밥이 어찌나 뿌듯하던지.</p>
+
+    <div class="pull">
+      <p>분명 내 제자인데, 요즘은 내가 그 친구에게 배우는 게 더 많다.</p>
+    </div>
+
+    <p>마인드가 좋다. 사람을 대하는 태도도, 일을 대하는 자세도. 아직 많이 부족하던 시절엔 내가 혼낸 적도 많았는데 — 지금은 진심으로 <span class="accent">리스펙</span>한다.</p>
+
+    <p>사실 이야기를 나누다, 우리 회사엔 이제 퍼블리셔라는 자리가 없어졌다는 말은 차마 꺼내지 못했다. 부끄러워서. 절대 누구를, 무엇을 깎아내리려는 게 아니다. 다만 한 사람의 성장 경로였던 자리가 그렇게 조용히 사라져가는 걸 지켜보는 마음이, 조금 복잡했을 뿐이다.</p>
+
+    <span class="emph">가르친다는 건, 결국 함께 자라는 일이었다.</span>
+
+    <div class="closer">
+      <p>이번 주 금요일에도 그 친구를 만난다.</p>
+      <p>또 재미있는 이야기를 잔뜩 해야지.</p>
+      <p>밥값은, 이번엔 내가 내야겠다.</p>
+    </div>
+
+    <p class="sign">2026년 12월 9일, 자랑스러운 제자를 떠올리며 — 정규혁.</p>
+
+    <div class="author">
+      <span class="avatar" aria-hidden="true">정</span>
+      <span>
+        <b>정규혁</b>
+        <small>AI · Media Engineer — 규혁 다이얼로그</small>
+      </span>
+    </div>
+  </article>
+
+  <div class="entry-divider"><span class="lbl">같은 날 · 또 다른 기록</span></div>
+
+  <article class="article">
+    <p class="date-mark">2026년 12월 9일.</p>
+    <p class="lead-p">요즘 ‘AI 바이브 코딩’이라는 말이 참 뜨겁다. 그리고 누군가에겐 그게 분명 기회가 된다.</p>
+
+    <p>기술이 사람의 손을 덜어주는 건 반가운 일이다. 나 역시 도구는 적극적으로 쓰는 사람이다. 그런데 요즘 들려오는 이야기는 조금 결이 다르다. <strong>코드를 검증하지도 않고, 심지어 자기가 짠 로직을 한 번 들여다보지도 않은 채 “개발했다”고 말한다.</strong></p>
+
+    <p>나는 거기서 멈칫하게 된다.</p>
+
+    <div class="pull">
+      <p>최소한, 자기가 내보낸 코드를 리뷰할 양심은 있어야 하지 않나.</p>
+    </div>
+
+    <p>이건 실력의 문제가 아니라 태도의 문제다. 딸깍 한 번으로 결과물이 나오는 시대일수록, 그 결과를 끝까지 책임지고 읽어내는 사람과 그렇지 않은 사람의 차이는 더 벌어진다고 믿는다. 적어도 내 마음가짐은 그렇다.</p>
+
+    <p>물론 세상 회사가 다 내 뜻대로 되지는 않는다. 그걸 모르지 않는다.</p>
+
+    <h2>요즘 나는, 논문이 재미있다</h2>
+
+    <p>웹을 찍고 백엔드를 찍는 일은 여전히 잘한다. 그건 이제 나에게 플러스에 가깝다. 그런데 요즘은 <strong>논문을 쓰고, 모델을 연구하는 일이 진짜 재미있다.</strong> 밤을 새워도 피곤하지 않은, 그 몰입의 감각이 다시 돌아왔다.</p>
+
+    <p>그래서 스스로에게 묻는다. 연구자의 길이 나에게 맞는 걸까. 박사(博士). 문득 새로운 목표가 하나 생겼다. 아직은 좀 더 고민해야겠지만, 가슴이 뛴다는 것만은 분명하다.</p>
+
+    <h2>정든 일터, 그리고 넓은 세상</h2>
+
+    <p>한편으로는, 오래 정들었던 일터가 조금씩 아쉬워져 간다. 더 발전적이고 더 재미있게 개발할 수 있을 텐데 하는 마음. 누군가에겐 “별거 아니네?” 싶은 일도, 나에겐 아쉬움으로 남는다. 나만 유난인가 싶다가도, 결국 애정이 있으니 아쉬운 거라고 스스로를 다독인다.</p>
+
+    <p>사람을 만나 하소연을 해봐도 쉬이 풀리지 않던 마음이, 요즘은 <strong>외부 강의를 나가고 바깥의 사람들을 만나면서</strong> 조금씩 풀린다. 그 자리가 참 재미있다. 회사 일도 여전히 열심히 하고 있고, 나는 아직 개발도 잘한다. 자만이 아니라 진짜로 그렇다.</p>
+
+    <p>겸손이 미덕이라지만, 솔직히 겸손은 어렵다. 웃기게도 그렇다. 그래도 하나는 놓지 않으려 한다.</p>
+
+    <span class="emph">초심(初心)을 잊지 말자.<br>세상은, 생각보다 훨씬 넓다.</span>
+
+    <div class="closer">
+      <p>개발자들아, 자부심 좀 갖자. 제발.</p>
+      <p>나는 여전히 현역이고, 아직 하고 싶은 게 너무 많다.</p>
+      <p>오늘도 요즘 꽂힌 발렌타인을 한 잔 들이켜며, 다시 초심을 되새긴다.</p>
+    </div>
+
+    <p class="sign">2026년 12월 9일, 양주 한 잔과 함께 생각을 정리하며 — 정규혁.</p>
+
+    <div class="author">
+      <span class="avatar" aria-hidden="true">정</span>
+      <span>
+        <b>정규혁</b>
+        <small>AI · Media Engineer — 규혁 다이얼로그</small>
+      </span>
+    </div>
+  </article>
+
+  <div class="entry-divider"><span class="lbl">지난 기록 · Past Entry</span></div>
+
+  <article class="article">
+    <p class="date-mark">2026년 11월 4일.</p>
+    <p class="lead-p">2006년 11월 4일, 개발자의 길에 들어선 지 오늘로 정확히 20년이 되었다.</p>
+
+    <p>돌아보면 참 치열하게 살아왔다.</p>
+
+    <p>20년 전, 패기와 자신감 하나로 시작했던 개발자의 삶. 그 시절에는 많은 개발자들이 스터디를 하고, 새로운 기술을 배우고, 발표하며 서로의 실력을 증명하기 위해 노력했다. 나 역시 누구보다 잘하고 싶었고, 뒤처지지 않기 위해 끊임없이 도전했다.</p>
+
+    <p>그리고 어느덧 20년.</p>
+
+    <p>이제는 AI가 개발자를 대체할 것이라는 이야기가 나오는 시대가 되었다. 하지만 <strong>개발자로서의 나의 자부심은 여전히 변함이 없다.</strong></p>
+
+    <p>수많은 기술이 등장하고 사라지는 동안에도 나는 실무를 놓지 않았다. 직접 코드를 보고, 문제를 해결하고, 새로운 기술에 도전하며 내가 목표했던 자리까지 올라왔다고 자부한다.</p>
+
+    <h2>모든 순간이 만족스러웠던 것은 아니다</h2>
+
+    <p>때로는 회사가 나의 열정과 역량을 모두 담아내지 못한다고 느꼈고, 조직이 내가 원하는 방향으로 흘러가지 않을 때도 있었다.</p>
+
+    <p>하지만 20년을 지나오며 깨달은 것이 있다.</p>
+
+    <div class="pull">
+      <p>회사가 나의 가치를 결정하는 것은 아니다.</p>
+    </div>
+
+    <p>조직이 나를 담을 그릇이 작다고 해서 내 가능성까지 작아질 필요는 없다. 당장 인정받지 못하더라도 묵묵히 자신의 길을 걸어가면, 언젠가는 쌓아온 실력과 시간이 나를 증명해 줄 것이라 믿는다.</p>
+
+    <h2>후배 개발자들에게</h2>
+
+    <p>이 글을 읽는 후배 개발자들에게 꼭 전하고 싶다.</p>
+
+    <span class="emph">남의 평가보다 자신의 성장에 집중하길.<br>그리고 어떤 변화 속에서도 스스로의 가치를 잃지 않길.</span>
+
+    <p>20년 전의 나를 여기까지 이끈 것은 패기와 자신감이었다. 앞으로의 20년을 이끌어갈 것 역시 여전히 식지 않은 <span class="accent">열정</span>일 것이다.</p>
+
+    <div class="closer">
+      <p>20년의 경력은 나의 자부심이지, 나의 한계가 아니다.</p>
+      <p>나는 여전히 현역 개발자다.</p>
+      <p>그리고 아직, 나의 전성기는 끝나지 않았다.</p>
+    </div>
+
+    <p class="sign">2026년 11월 4일, 개발자 인생 20주년을 기록하며.</p>
+
+    <div class="author">
+      <span class="avatar" aria-hidden="true">정</span>
+      <span>
+        <b>정규혁</b>
+        <small>AI · Media Engineer — 규혁 다이얼로그</small>
+      </span>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 정규혁 · 규혁 다이얼로그</span>
+    <a class="top" href="#top">맨 위로 ↑</a>
+  </div>
+</footer>
+
+<style>
+/* mobile optimization */
+body{overflow-x:clip}
+img{max-width:100%;height:auto}
+</style>
+</body>
+</html>

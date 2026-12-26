@@ -1,0 +1,113 @@
+/* ============================================================================
+   Mobile portrait deck — overrides on top of ../assets/deck.css
+   Canvas is 1080×1920 (9:16) scaled to the phone width, so type is sized up for
+   the artboard (roughly 2.5–3× the desktop sizes) to stay readable on a phone.
+   ============================================================================ */
+
+.stage { width: 1080px; height: 1920px; border-radius: 0; }
+.bg-grid { background-size: 60px 60px; -webkit-mask-image: radial-gradient(820px 1200px at 58% 34%, #000 32%, transparent 88%); mask-image: radial-gradient(820px 1200px at 58% 34%, #000 32%, transparent 88%); }
+.slide::before { background: radial-gradient(900px 900px at 84% 2%, color-mix(in srgb, var(--c) 14%, transparent), transparent 64%); }
+
+/* header */
+.hdr { left: 70px; top: 104px; width: 940px; }
+.kicker { font-size: 30px; letter-spacing: .16em; gap: 16px; }
+.kicker::before { width: 46px; height: 4px; }
+.h2 { font-size: 76px; margin-top: 22px; line-height: 1.12; }
+.lead-txt { font-size: 40px; margin-top: 20px; max-width: 940px; line-height: 1.5; }
+
+/* chips / labels */
+.label { font-size: 28px; letter-spacing: .14em; }
+.chip { font-size: 32px; padding: 18px 28px; gap: 12px; }
+.chip .dot { width: 16px; height: 16px; }
+
+/* stat cards */
+.mcard { padding: 40px 44px; }
+.mcard .lb { font-size: 30px; }
+.mcard .v { margin-top: 20px; font-size: 118px; }
+.mcard .v em { font-size: 54px; margin-left: 8px; }
+.mcard p { margin-top: 18px; font-size: 32px; }
+
+/* profile */
+.photo-card { padding: 24px; }
+.fact { grid-template-columns: 200px 1fr; gap: 20px; padding: 24px 0; font-size: 38px; }
+.fact b { font-size: 28px; letter-spacing: .06em; }
+.edu { padding: 40px 44px; }
+.edu .ic { width: 92px; height: 92px; border-radius: 24px; }
+.edu .ic svg { width: 46px; height: 46px; }
+.edu b { font-size: 50px; }
+.edu span { margin-top: 10px; font-size: 34px; }
+
+/* timeline (career) — vertical */
+.vline { width: 5px; border-radius: 3px; background: linear-gradient(180deg, var(--mint), var(--sky)); box-shadow: 0 0 18px color-mix(in srgb, var(--mint) 45%, transparent); }
+.era-node { width: 40px; height: 40px; border-width: 8px; box-shadow: 0 0 0 10px color-mix(in srgb, var(--c) 16%, transparent), 0 0 26px var(--c); }
+.era { padding: 40px 44px; }
+.era .period { display: block; font: 800 34px/1 var(--display); letter-spacing: .04em; color: var(--c); margin-bottom: 14px; }
+.era .org { font-size: 52px; }
+.era .role { margin-top: 10px; font-size: 30px; }
+.era p { margin-top: 22px; padding-top: 22px; font-size: 36px; line-height: 1.5; }
+
+/* certs */
+.ctitle { gap: 22px; }
+.ctitle i { width: 92px; height: 92px; border-radius: 24px; }
+.ctitle i svg { width: 44px; height: 44px; }
+.ctitle b { font-size: 56px; }
+.ctitle em { font-size: 32px; padding: 12px 22px; }
+.dl li { padding: 30px 0; }
+.dl li b { font-size: 44px; }
+.dl li span { margin-top: 10px; font-size: 32px; }
+
+/* awards */
+.award { padding: 40px 44px; gap: 28px; }
+.award .yr { font-size: 84px; }
+.award b { font-size: 46px; }
+.award span { margin-top: 14px; font-size: 32px; }
+.award .medal { width: 110px; height: 110px; font-size: 36px; }
+
+/* research */
+.paper { padding: 50px 54px; }
+.paper .no { font-size: 32px; letter-spacing: .18em; }
+.paper b { margin-top: 26px; font-size: 62px; }
+.paper p { margin-top: 26px; font-size: 40px; line-height: 1.55; }
+.paper .tags { margin-top: 36px; }
+
+/* projects */
+.proj { padding: 26px; }
+.proj .no { font-size: 30px; letter-spacing: .16em; }
+.proj b { margin-top: 18px; font-size: 56px; }
+.proj p { margin-top: 20px; font-size: 38px; line-height: 1.5; }
+.proj .tags { margin-top: 28px; }
+
+/* skills */
+.tile { padding: 44px 46px; }
+.tile .ic { width: 104px; height: 104px; border-radius: 28px; }
+.tile .ic svg { width: 50px; height: 50px; }
+.tile .en { margin-top: 30px; font-size: 26px; letter-spacing: .14em; }
+.tile b { margin-top: 14px; font-size: 52px; }
+.tile p { margin-top: 20px; font-size: 36px; line-height: 1.5; }
+
+/* cover */
+.cring { border-width: 2px; }
+.cover-kick { font-size: 36px; letter-spacing: .4em; }
+.cover-mark { font-size: 210px; line-height: .92; letter-spacing: -.05em; }
+.cover-line { height: 7px; border-radius: 4px; }
+.cover-role { font-size: 60px; }
+.cover-sub { font-size: 44px; line-height: 1.5; }
+.cover-date { font-size: 34px; letter-spacing: .2em; }
+.badge { padding: 26px 34px; gap: 22px; border-radius: 26px; }
+.badge .bi { width: 78px; height: 78px; border-radius: 20px; font-size: 28px; }
+.badge b { font-size: 44px; }
+.badge span { margin-top: 8px; font-size: 30px; }
+
+/* closing */
+.thanks { font-size: 118px; line-height: 1.08; }
+.contact { padding: 30px 44px; font-size: 42px; gap: 22px; border-radius: 26px; }
+.contact .ic svg { width: 44px; height: 44px; }
+.watermark { font-size: 620px; }
+
+/* chrome */
+.progress { height: 7px; }
+.foot { left: 70px; right: 70px; bottom: 46px; font-size: 24px; }
+.foot .fb { gap: 18px; }
+.foot .fb .m { font-size: 26px; }
+.hint { bottom: 48px; padding: 16px 28px; font-size: 24px; border-radius: 999px; }
+.hint kbd { font-size: 20px; padding: 5px 10px; }

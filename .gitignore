@@ -1,0 +1,28 @@
+# === 비밀정보 / 서버 관리 (절대 커밋 금지) ===
+ga-admin/
+*.env
+
+# === IDE / 에디터 ===
+.idea/
+*.save
+*_b
+
+# === OS / 윈도우 흔적 ===
+*Zone.Identifier
+Thumbs.db
+.DS_Store
+
+# === 백업 / 임시 ===
+*.bak
+*.bak-*
+_*.sh
+*.tmp
+
+# === 중복 / 사용하지 않는 페이지 ===
+index2.html
+index33333.html
+index333333.html
+index_1015.html
+index.nginx-debian.html
+HTTP
+naju_jeong_beolcho_2026.html
